@@ -527,7 +527,7 @@ export default function HomePage() {
         {error && <p className="text-red-500 mt-4 text-center">{error}</p>}
 
         <p className="text-center text-gray-500 mt-10 text-sm">
-          © 2026 USTPV | Developed by Sir Jerald | Version 2
+          © 2026 USTPV
         </p>
       </div>
     </div>

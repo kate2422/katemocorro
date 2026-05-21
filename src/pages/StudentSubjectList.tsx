@@ -333,7 +333,7 @@ export default function StudentSubjectList() {
             Back to Login
           </button>
           <p className="text-white/50 text-xs">
-            © 2026 USTPV | Developed by Sir Jerald | Version 2
+            © 2026 USTPV
           </p>
         </div>
       </div>
